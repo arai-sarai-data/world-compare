@@ -20,7 +20,16 @@
   },
   {
    "url": "http://api.data.ipu.org/v1/chambers?page[size]=100&page[number]=3",
-   "n": 81,
+   "n": 100,
+   "top": [
+    "meta",
+    "links",
+    "data"
+   ]
+  },
+  {
+   "url": "http://api.data.ipu.org/v1/chambers?page[size]=100&page[number]=4",
+   "n": 12,
    "top": [
     "meta",
     "links",
@@ -77,6 +86,7 @@
   "is_code_of_conduct",
   "is_committee_meetings_open",
   "is_constituency_office",
+  "is_continuous_chamber",
   "is_electoral_quota_women",
   "is_electoral_quota_youth",
   "is_group_min_members",
@@ -150,6 +160,7 @@
   "year_inquiries_number",
   "youngest_member",
   "gov_and_parl_member",
+  "is_abolished_chamber",
   "group_min_members_percentage",
   "num_written_question_answ_percentage",
   "budget_dates_diff",
@@ -202,6 +213,7 @@
   "specialized_body__youth",
   "specialized_body__youth_caucus",
   "last_election",
+  "chamber_status",
   "gender_quota_or_reserved_seats",
   "youth_quota_or_reserved_seats"
  ],
@@ -211,8 +223,8 @@
    "basic_salary": "[{\"value\":{\"type\":\"AFN\",\"value\":2400000},\"date_from\":\"2018-01-01\",\"date_to\":\"2018-12-31\",\"date_valid_until\":\"2018-12-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{\"notes\":{\"en\":\"\",\"fr\":\"\"},\"source\":{\"en\":\"\",\"fr\":\"\"}}},{\"value\":{\"type\":\"AFN\",\"value\":2400000},\"date_from\":\"2019-01-01\",\"date_to\":\"2019-12-31\",\"date_valid_until\":\"2023-12-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{\"notes\":{\"en\":\"\",\"fr\":\"\"},\"source\":{\"en\":\"\",\"fr\":\"\"}}}]",
    "basic_salary_ppp": "[{\"value\":{\"type\":\"PPP\",\"value\":139923.74156084933},\"date_from\":\"2018-01-01\",\"date_to\":\"2018-12-31\",\"date_valid_until\":\"2018-12-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}},{\"value\":{\"type\":\"PPP\",\"value\":133706.97003292534},\"date_from\":\"2019-01-01\",\"date_to\":\"2019-12-31\",\"date_valid_until\":\"2023-12-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}}]",
    "current_women_percent": "[{\"value\":1.9047619047619049,\"date_from\":\"1965-07-01\",\"date_to\":\"1969-08-31\",\"date_valid_until\":\"1969-08-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}},{\"value\":0,\"date_from\":\"1969-09-01\",\"date_to\":\"1987-12-31\",\"date_valid_until\":\"1987-12-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}},{\"value\":2.9787234042553195,\"date_from\":\"1988-01-01\",\"date_to\":\"2005-08-31\",\"date_valid_until\":\"2005-08-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}},{\"value\":27.309236947791167,\"date_from\":\"2005-09-01\",\"date_to\":\"2006-12-31\",\"date_valid_until\":\"2006-12-31\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}},{\"value\":27.685950413223143,\"date_from\":\"2007-01-01\"",
-   "total_younger_45_percentage": "[{\"value\":48.57142857142857,\"date_from\":\"2011-01-26\",\"date_to\":\"2019-04-25\",\"date_valid_until\":\"2019-04-25\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}},{\"value\":50.806451612903224,\"date_from\":\"2019-04-26\",\"date_to\":\"2021-08-30\",\"date_valid_until\":\"2025-04-25\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}}]",
-   "is_suspended_chamber": "[{\"value\":false,\"date_from\":\"1965-07-01\",\"date_to\":\"2022-02-28\",\"date_valid_until\":\"2022-02-28\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{\"notes\":{\"en\":\"\",\"fr\":\"\"}}},{\"value\":true,\"date_from\":\"2022-03-01\",\"date_to\":\"\",\"date_valid_until\":\"\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{\"notes\":{\"en\":\"The Parliament of Afghanistan, the Jirga (National Assembly), comprising the Wolesi Jirga (House of the People) and the Meshrano Jirga (House of Elders), was effectively dissolved following the Taliban takeover in August 2021\",\"fr\":\"Le Parlement de l’Afghanistan, la Jirga (Assemblée nationale) - composée de la Wolesi Jirga (Chambre du peuple) et de la Meshrano Jirga (Conseil",
+   "total_younger_45_percentage": "[{\"value\":48.57142857142857,\"date_from\":\"2011-01-26\",\"date_to\":\"2019-04-25\",\"date_valid_until\":\"2019-04-25\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}},{\"value\":50.806451612903224,\"date_from\":\"2019-04-26\",\"date_to\":\"2021-08-14\",\"date_valid_until\":\"2021-08-14\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{}}]",
+   "is_suspended_chamber": "[{\"value\":false,\"date_from\":\"1965-07-01\",\"date_to\":\"2021-08-14\",\"date_valid_until\":\"2021-08-14\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{\"notes\":{\"en\":\"\",\"fr\":\"\"}}},{\"value\":true,\"date_from\":\"2021-08-15\",\"date_to\":\"\",\"date_valid_until\":\"\",\"next_check_date\":\"\",\"missing_reason\":\"\",\"annotation\":{\"notes\":{\"en\":\"The Parliament of Afghanistan, the Jirga (National Assembly), comprising the Wolesi Jirga (House of the People) and the Meshrano Jirga (House of Elders), was effectively dissolved following the Taliban takeover in August 2021\",\"fr\":\"Le Parlement de l’Afghanistan, la Jirga (Assemblée nationale) - composée de la Wolesi Jirga (Chambre du peuple) et de la Meshrano Jirga (Conseil",
    "struct_parl_status": "{\"value\":{\"term\":\"lower_chamber\"},\"missing_reason\":\"\",\"annotation\":{}}"
   },
   "JP-LC01": {
